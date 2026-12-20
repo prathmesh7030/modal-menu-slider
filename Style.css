@@ -15,3 +15,9 @@ body {
   margin: 0;
   transition: transform 0.3s ease;
 }
+
+
+body.show-nav {
+  /* Width of nav */
+  transform: translateX(200px);
+}
